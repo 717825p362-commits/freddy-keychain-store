@@ -1,0 +1,20 @@
+ecommerce-app/
+
+frontend/
+├── pages/
+├── components/
+├── styles/
+├── public/
+
+backend/
+├── controllers/
+├── routes/
+├── models/
+├── middleware/
+├── uploads/
+├── server.js
+
+admin/
+├── pages/
+├── components/
+├── styles/
